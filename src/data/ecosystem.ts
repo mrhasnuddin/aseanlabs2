@@ -12,6 +12,18 @@ export const PROJECTS = [
     defaultTestimony: '',
   },
   {
+    id: 'presskl',
+    name: 'PressKL · Hipz Media',
+    tags: ['Media', 'PR'],
+    descriptionKey: 'ecosystem.presskl.desc',
+    defaultDescription:
+      'Official media partner of ASEAN Labs. Malaysia and regional Asian publication covering technology, business, AI, fintech, PR, and market trend reports.',
+    url: 'https://presskl.com/',
+    logo: '/projects/presskl.svg',
+    testimonyKey: '',
+    defaultTestimony: '',
+  },
+  {
     id: 't1',
     name: 'TeaDAO',
     tags: ['DAO'],

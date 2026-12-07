@@ -180,6 +180,15 @@ function CapabilitiesSection() {
                           <p>{t(`services.svc${n}Desc`)}</p>
                         </div>
                       ))}
+                      {cap.id === 'creative' && (
+                        <p className="al-cap-partner">
+                          <a href="https://presskl.com/" target="_blank" rel="noopener noreferrer">
+                            PressKL · Hipz Media
+                            <ArrowTopRightIcon width={14} height={14} aria-hidden="true" />
+                          </a>{' '}
+                          {t('home.mediaCapabilityNote')}
+                        </p>
+                      )}
                       {cap.id === 'development' && (
                         <p className="al-cap-partner">
                           <a href="https://hevium.xyz/" target="_blank" rel="noopener noreferrer">

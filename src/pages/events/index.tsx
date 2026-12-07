@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { PageIntro, PageShell } from '@/components/PageLayout';
 import { EventsMotif } from '@/components/home/CapabilityArtwork';
 import { EventCard } from '@/components/events/EventCard';
+import { MediaPartnerCard } from '@/components/events/MediaPartnerCard';
 import { EVENTS, type EventCategory } from '@/data/events';
 import { useTranslation } from '@/hooks/useTranslation';
 import styles from '@/components/events/Events.module.css';
@@ -20,6 +21,7 @@ export default function EventsPage() {
         {FILTERS.map((item) => <button key={item} type="button" aria-pressed={filter === item} onClick={() => setFilter(item)}>{t(`events.category.${item}`)}</button>)}
       </div><span className={styles.count} role="status">{visible.length} {t(visible.length === 1 ? 'events.recap' : 'events.recaps')}</span></div>
       <div className={styles.grid}>{visible.map((event) => <EventCard key={event.slug} event={event} headingLevel="h2" />)}</div>
+      <MediaPartnerCard headingLevel="h2" />
       <p className={styles.archiveNote}>{t('events.archiveNote')}</p>
     </div>
   </PageShell>;

@@ -23,6 +23,7 @@ const columns = [
       ['nav.integrations', '/#integrations'],
       ['nav.ecosystem', '/#ecosystem'],
       ['nav.dexPartner', 'https://hevium.xyz/'],
+      ['nav.mediaPartner', 'https://presskl.com/'],
     ],
   },
   {
