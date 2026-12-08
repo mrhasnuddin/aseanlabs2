@@ -9,11 +9,11 @@ export default function TeamCards() {
     <Head><title>Core team collection | ASEAN Labs</title><meta name="robots" content="noindex" /></Head>
     <main className={styles.page}>
       <nav className={styles.nav} aria-label="Preview navigation"><Link href="/"><ArrowLeftIcon aria-hidden="true" /> Back to ASEAN Labs</Link></nav>
-      <header className={styles.heading}><h1>The people<br />behind the work.</h1><div>Builders with different strengths.<br />One team getting things shipped.</div></header>
+      <header className={styles.heading}><h1>The people<br />behind the work.</h1><div>Different specialties, working as one team to get projects shipped.</div></header>
       <ul className={styles.collection}>
         {TEAM.map((member) => <li key={member.id}>
           <TeamCard id={member.id} />
-          <a className={styles.download} href={member.portrait} download><DownloadIcon aria-hidden="true" /> Download {member.name}’s portrait · PNG</a>
+          <a className={styles.download} href={member.portrait} download><DownloadIcon aria-hidden="true" /> Download {member.name}&apos;s portrait · PNG</a>
         </li>)}
       </ul>
       <footer className={styles.footer}><span>ASEAN LABS © {new Date().getFullYear()}</span><span>CORE TEAM / 3 PORTRAITS</span></footer>

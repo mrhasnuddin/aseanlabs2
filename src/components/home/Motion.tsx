@@ -98,7 +98,7 @@ export function CountUp({ value }: { value: string }) {
   }, [value]);
   return (
     <>
-      <span ref={ref} className="al-count" aria-hidden="true">
+      <span ref={ref} className="al-count" aria-hidden="true" data-nosnippet="">
         {value}
       </span>
       <span className="sr-only">{value}</span>

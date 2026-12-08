@@ -182,12 +182,12 @@ const MEDIA_PACKAGES: PackageItem[] = [
 ];
 
 const ADDONS = [
-  ['intake.addonAma', '350–500 USDT'],
-  ['intake.addonPost', '150–250 USDT'],
-  ['intake.addonRt', '75–100 USDT'],
-  ['intake.addonBlast', '200–300 USDT'],
-  ['intake.addonQuest', '350–500 USDT'],
-  ['intake.addonPresskl', '500–850 USDT'],
+  ['intake.addonAma', '350-500 USDT'],
+  ['intake.addonPost', '150-250 USDT'],
+  ['intake.addonRt', '75-100 USDT'],
+  ['intake.addonBlast', '200-300 USDT'],
+  ['intake.addonQuest', '350-500 USDT'],
+  ['intake.addonPresskl', '500-850 USDT'],
 ] as const;
 
 /* Decoration only: one faint line drawing per package, tucked into the card's top-right corner
@@ -296,7 +296,7 @@ function PackageCards({
             href={buildIntakeUrl(locale, item.intakePkg)}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`${t('intake.discuss')} — ${item.name}`}
+            aria-label={`${t('intake.discuss')}: ${item.name}`}
           >
             {t('intake.discuss')}
             <ArrowTopRightIcon aria-hidden="true" />

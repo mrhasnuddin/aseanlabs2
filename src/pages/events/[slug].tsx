@@ -12,7 +12,7 @@ export default function EventRecap({ event, related }: { event: EventRecord; rel
   const { t } = useTranslation();
   const photos = eventPhotos(event);
   const text = (field: string) => t(`events.${event.slug}.${field}`);
-  const alt = (n: number) => `${event.title} — ${t('events.photoAlt')} ${n}`;
+  const alt = (n: number) => `${event.title}: ${t('events.photoAlt')} ${n}`;
   return <PageShell title={`${event.title} | ASEAN Labs`} description={text('excerpt')} article shareImage={{ ...photos[0], alt: alt(1) }}>
     <article>
       <PageIntro crumb={event.title} parents={[{ label: t('events.nav'), href: '/events' }]} title={event.title} motif={<EventsMotif />}>
