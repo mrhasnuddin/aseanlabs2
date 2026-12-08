@@ -7,6 +7,8 @@ import zhCN from '@/locales/zh-CN.json';
 import vi from '@/locales/vi.json';
 import ja from '@/locales/ja.json';
 import ko from '@/locales/ko.json';
+import kk from '@/locales/kk.json';
+import ru from '@/locales/ru.json';
 
 const dictionaries: Record<string, Record<string, string>> = {
   en,
@@ -17,6 +19,8 @@ const dictionaries: Record<string, Record<string, string>> = {
   vi,
   ja,
   ko,
+  kk,
+  ru,
 };
 
 export const LOCALE_NAMES: Record<string, string> = {
@@ -28,6 +32,8 @@ export const LOCALE_NAMES: Record<string, string> = {
   vi: 'Tiếng Việt',
   ja: '日本語',
   ko: '한국어',
+  kk: 'Қазақша',
+  ru: 'Русский',
 };
 
 export const LOCALE_SHORT: Record<string, string> = {
@@ -39,6 +45,8 @@ export const LOCALE_SHORT: Record<string, string> = {
   vi: 'VI',
   ja: 'JA',
   ko: 'KO',
+  kk: 'KK',
+  ru: 'RU',
 };
 
 export const LOCALE_FLAGS: Record<string, string> = {
@@ -50,6 +58,8 @@ export const LOCALE_FLAGS: Record<string, string> = {
   vi: '🇻🇳',
   ja: '🇯🇵',
   ko: '🇰🇷',
+  kk: '🇰🇿',
+  ru: '🇷🇺',
 };
 
 export function useTranslation() {

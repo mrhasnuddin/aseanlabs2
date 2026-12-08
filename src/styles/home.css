@@ -349,6 +349,8 @@ body {
   top: calc(100% + var(--al-space-2));
   z-index: var(--al-z-panel);
   min-width: 220px;
+  max-height: min(480px, 70dvh);
+  overflow-y: auto;
   margin: 0;
   padding: var(--al-space-2);
   list-style: none;

@@ -13,6 +13,8 @@ const OG_LOCALES: Record<string, string> = {
   vi: 'vi_VN',
   ja: 'ja_JP',
   ko: 'ko_KR',
+  kk: 'kk_KZ',
+  ru: 'ru_RU',
 };
 
 /* Title, description, canonical, language alternates and share-card tags for every page. */
